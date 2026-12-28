@@ -15,6 +15,12 @@
     "lib/*"
   ],
   "dependencies": {
-    "reduced-ordered-binary-decision-diagrams": "1.0.0"
+    "reduced-ordered-binary-decision-diagrams": "1.1.0"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  },
+  "scripts": {
+    "test": "jest"
   }
 }
